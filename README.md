@@ -1,7 +1,7 @@
 <!-- NAV_START -->
-> **Navigation:** [🏠 Code (`main`)](https://github.com/souvik-dey-28/scientific-calculator-javafx/tree/main) | [📥 `downloads` Branch](https://github.com/souvik-dey-28/scientific-calculator-javafx/tree/downloads) | [📦 Release Assets](https://github.com/souvik-dey-28/scientific-calculator-javafx/releases/tag/v1.0.1) | [🌐 All-Platforms Download Center](https://souvik-dey-28.github.io/TCS-Scientific-Calculator/) | [📖 `DOWNLOAD.md`](https://github.com/souvik-dey-28/scientific-calculator-javafx/blob/main/DOWNLOAD.md) | [🚀 Unified Hub](https://github.com/souvik-dey-28/TCS-Scientific-Calculator)
+> **Navigation:** [🏠 Code (`main`)](https://github.com/souvik2812/scientific-calculator-javafx/tree/main) | [📥 `downloads` Branch](https://github.com/souvik2812/scientific-calculator-javafx/tree/downloads) | [📦 Release Assets](https://github.com/souvik2812/scientific-calculator-javafx/releases/tag/v1.0.1) | [🌐 All-Platforms Download Center](https://souvik2812.github.io/TCS-Scientific-Calculator/) | [📖 `DOWNLOAD.md`](https://github.com/souvik2812/scientific-calculator-javafx/blob/main/DOWNLOAD.md) | [🚀 Unified Hub](https://github.com/souvik2812/TCS-Scientific-Calculator)
 >
-> **Direct Platform Downloads:** [⬇️ JavaFX Runnable Bundle + Libs (.ZIP, 8.33 MB)](https://github.com/souvik-dey-28/scientific-calculator-javafx/releases/download/v1.0.1/tcs-scientific-calculator-javafx-1.0.1.zip) · [⬇️ Compiled Application JAR (.JAR, 58 KB)](https://github.com/souvik-dey-28/scientific-calculator-javafx/releases/download/v1.0.1/tcs-scientific-calculator-javafx-1.0.1.jar)
+> **Direct Platform Downloads:** [⬇️ JavaFX Runnable Bundle + Libs (.ZIP, 8.33 MB)](https://github.com/souvik2812/scientific-calculator-javafx/releases/download/v1.0.1/tcs-scientific-calculator-javafx-1.0.1.zip) · [⬇️ Compiled Application JAR (.JAR, 58 KB)](https://github.com/souvik2812/scientific-calculator-javafx/releases/download/v1.0.1/tcs-scientific-calculator-javafx-1.0.1.jar)
 <!-- NAV_END -->
 
 # Scientific Calculator (JavaFX Desktop)
@@ -53,13 +53,14 @@ scientific-calculator-javafx/
 
 
 
+
 ## Platform Downloads & Release Assets
 
-- **This Platform's Release Page**: [https://github.com/souvik-dey-28/scientific-calculator-javafx/releases/tag/v1.0.1](https://github.com/souvik-dey-28/scientific-calculator-javafx/releases/tag/v1.0.1)
-- **`downloads` Branch**: [https://github.com/souvik-dey-28/scientific-calculator-javafx/tree/downloads](https://github.com/souvik-dey-28/scientific-calculator-javafx/tree/downloads)
-- **All-Platforms Hub Releases**: [https://github.com/souvik-dey-28/TCS-Scientific-Calculator/releases](https://github.com/souvik-dey-28/TCS-Scientific-Calculator/releases)
+- **This Platform's Release Page**: [https://github.com/souvik2812/scientific-calculator-javafx/releases/tag/v1.0.1](https://github.com/souvik2812/scientific-calculator-javafx/releases/tag/v1.0.1)
+- **`downloads` Branch**: [https://github.com/souvik2812/scientific-calculator-javafx/tree/downloads](https://github.com/souvik2812/scientific-calculator-javafx/tree/downloads)
+- **All-Platforms Hub Releases**: [https://github.com/souvik2812/TCS-Scientific-Calculator/releases](https://github.com/souvik2812/TCS-Scientific-Calculator/releases)
 
 | Download | File / Hosting | Link |
 | :--- | :--- | :--- |
-| JavaFX Runnable Bundle + Libs (.ZIP, 8.33 MB) | `tcs-scientific-calculator-javafx-1.0.1.zip` | [Download from Release](https://github.com/souvik-dey-28/scientific-calculator-javafx/releases/download/v1.0.1/tcs-scientific-calculator-javafx-1.0.1.zip) · [From `downloads` branch](https://github.com/souvik-dey-28/scientific-calculator-javafx/raw/downloads/packages/tcs-scientific-calculator-javafx-1.0.1.zip) |
-| Compiled Application JAR (.JAR, 58 KB) | `tcs-scientific-calculator-javafx-1.0.1.jar` | [Download from Release](https://github.com/souvik-dey-28/scientific-calculator-javafx/releases/download/v1.0.1/tcs-scientific-calculator-javafx-1.0.1.jar) · [From `downloads` branch](https://github.com/souvik-dey-28/scientific-calculator-javafx/raw/downloads/packages/tcs-scientific-calculator-javafx-1.0.1.jar) |
+| JavaFX Runnable Bundle + Libs (.ZIP, 8.33 MB) | `tcs-scientific-calculator-javafx-1.0.1.zip` | [Download from Release](https://github.com/souvik2812/scientific-calculator-javafx/releases/download/v1.0.1/tcs-scientific-calculator-javafx-1.0.1.zip) · [From `downloads` branch](https://github.com/souvik2812/scientific-calculator-javafx/raw/downloads/packages/tcs-scientific-calculator-javafx-1.0.1.zip) |
+| Compiled Application JAR (.JAR, 58 KB) | `tcs-scientific-calculator-javafx-1.0.1.jar` | [Download from Release](https://github.com/souvik2812/scientific-calculator-javafx/releases/download/v1.0.1/tcs-scientific-calculator-javafx-1.0.1.jar) · [From `downloads` branch](https://github.com/souvik2812/scientific-calculator-javafx/raw/downloads/packages/tcs-scientific-calculator-javafx-1.0.1.jar) |
